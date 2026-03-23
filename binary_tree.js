@@ -7,13 +7,19 @@ class Node{
     }
 }
 
-const a=new new Node("A");
-const b=new new Node("B");
-const c=new new Node("C");
-const d=new new Node("D");
-const e=new new Node("E");
-const f=new new Node("F");
+const a= new Node("A");
+const b= new Node("B");
+const c= new Node("C");
+const d= new Node("D");
+const e= new Node("E");
+const f= new Node("F");
 
 a.left=b;
 a.right=c;
-b.left=
+b.left=d;
+b.right=e
+
+c.right= f;
+
+console.log(a.data);
+console.log(a.right.data)
